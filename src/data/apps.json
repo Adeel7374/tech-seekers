@@ -89,10 +89,10 @@
   },
   {
     "id": 7,
-    "name": "Block Blast: Neon Puzzle",
+    "name": "Neon Grid Puzzle",
     "category": "Puzzle",
-    "description": "Drag neon blocks, clear lines, and chain glowing combos in this colorful puzzle classic.",
-    "shortDesc": "Neon blocks and glowing combos",
+    "description": "Drag neon blocks onto the grid, clear lines, and chain glowing combos in this colorful puzzle game.",
+    "shortDesc": "Neon grid blocks and glowing combos",
     "playStoreUrl": "https://play.google.com/store/apps/details?id=com.neonforge.blockblast",
     "icon": "../assets/blockblast-icon.png",
     "screenshots": [
@@ -125,5 +125,60 @@
       "../assets/clapfind-1.png"
     ],
     "color": "#f97316"
+  },
+  {
+    "id": 10,
+    "name": "Nexio VPN",
+    "category": "Utility",
+    "description": "A secure and private Android VPN app, live on Google Play in 60 locales.",
+    "shortDesc": "Secure and private Android VPN",
+    "playStoreUrl": "https://play.google.com/store/apps/details?id=com.techseekers.nexiovpn",
+    "icon": "N",
+    "screenshots": [],
+    "color": "#06b6d4"
+  },
+  {
+    "id": 11,
+    "name": "Arrowly",
+    "category": "Puzzle",
+    "description": "An arrow puzzle game for Android. Currently in closed testing on Google Play.",
+    "shortDesc": "Arrow puzzle game, in closed testing",
+    "status": "Closed testing",
+    "icon": "A",
+    "screenshots": [],
+    "color": "#f43f5e"
+  },
+  {
+    "id": 12,
+    "name": "TechSeekers All-in-One Tools",
+    "category": "Utility",
+    "description": "A Flutter app bringing 38 everyday tools together in one place. Currently in closed testing on Play Console.",
+    "shortDesc": "38 everyday tools in one Flutter app",
+    "status": "Closed testing",
+    "icon": "TS",
+    "screenshots": [],
+    "color": "#3b82f6"
+  },
+  {
+    "id": 13,
+    "name": "Screw & Nuts Puzzle",
+    "category": "Puzzle",
+    "description": "A Unity puzzle game currently in development.",
+    "shortDesc": "Unity puzzle game, in development",
+    "status": "In development",
+    "icon": "S&N",
+    "screenshots": [],
+    "color": "#a855f7"
+  },
+  {
+    "id": 14,
+    "name": "Bus Jam",
+    "category": "Puzzle",
+    "description": "A Unity puzzle game currently in development.",
+    "shortDesc": "Unity puzzle game, in development",
+    "status": "In development",
+    "icon": "BJ",
+    "screenshots": [],
+    "color": "#eab308"
   }
 ]

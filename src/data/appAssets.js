@@ -35,7 +35,7 @@ export const iconMap = {
   'BMI Calculator': bmiIcon,
   'QR Code Scanner': qrIcon,
   'Water Sort Puzzle: AquaPour': watersortIcon,
-  'Block Blast: Neon Puzzle': blockblastIcon,
+  'Neon Grid Puzzle': blockblastIcon,
   'Islamic Quiz: Quran & Hadith': islamicQuizIcon,
   'ClapFind: Clap to Find Phone': clapfindIcon,
 }
