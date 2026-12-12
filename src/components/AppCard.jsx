@@ -68,6 +68,7 @@ export default function AppCard({ app, index = 0, showScreenshots = false }) {
         </div>
       )}
 
+      {app.playStoreUrl ? (
       <a
         href={app.playStoreUrl}
         target="_blank"
@@ -79,6 +80,11 @@ export default function AppCard({ app, index = 0, showScreenshots = false }) {
         </svg>
         View on Google Play
       </a>
+      ) : (
+        <div className="flex items-center justify-center w-full py-2.5 rounded-xl bg-white/5 border border-white/10 text-sm font-medium text-slate-400">
+          {app.status || 'Coming soon'}
+        </div>
+      )}
     </motion.div>
   )
 }
