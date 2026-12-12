@@ -4,7 +4,7 @@ A production-ready company portfolio website for **Tech Seekers**, a mobile app 
 
 ## 🌐 Live Demo
 
-**[Visit the live website →](https://adeel7374.github.io/tech-seekers/)**
+**[Visit the live website →](https://tech-seekers.vercel.app/)**
 
 ## 🚀 Tech Stack
 
